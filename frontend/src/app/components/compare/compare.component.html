@@ -1,0 +1,57 @@
+<div class="compare-container">
+  <div class="header text-center">
+    <h2>Compare Your Options</h2>
+    <a routerLink="/result" class="back-link">← Back to Results</a>
+  </div>
+
+  <div class="card overflow-auto" *ngIf="recommendations.length > 0">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th *ngFor="let rec of recommendations">
+            <div class="car-name">{{rec.car.make}} {{rec.car.model}}</div>
+            <div class="car-price">₹ {{ rec.car.price / 100000 | number:'1.2-2' }} Lakh</div>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="feature-name">AI Score</td>
+          <td *ngFor="let rec of recommendations" class="score-cell">
+            <strong>{{rec.score}} / 100</strong>
+          </td>
+        </tr>
+        <tr>
+          <td class="feature-name">Fuel Type</td>
+          <td *ngFor="let rec of recommendations">{{rec.car.fuelType}}</td>
+        </tr>
+        <tr>
+          <td class="feature-name">Mileage</td>
+          <td *ngFor="let rec of recommendations">{{rec.car.mileage}} kmpl</td>
+        </tr>
+        <tr>
+          <td class="feature-name">Safety Rating</td>
+          <td *ngFor="let rec of recommendations">{{rec.car.safetyRating}} ★</td>
+        </tr>
+        <tr>
+          <td class="feature-name">Body Type</td>
+          <td *ngFor="let rec of recommendations">{{rec.car.bodyType}}</td>
+        </tr>
+        <tr>
+          <td class="feature-name">Seating Capacity</td>
+          <td *ngFor="let rec of recommendations">{{rec.car.seatCount}}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  
+  <div class="actions text-center" *ngIf="recommendations.length > 0">
+    <a routerLink="/quiz" class="btn-primary">Start New Search</a>
+  </div>
+
+  <div class="no-results text-center" *ngIf="recommendations.length === 0">
+    <h2>No cars to compare.</h2>
+    <a routerLink="/quiz" class="btn-primary">Go to Quiz</a>
+  </div>
+</div>

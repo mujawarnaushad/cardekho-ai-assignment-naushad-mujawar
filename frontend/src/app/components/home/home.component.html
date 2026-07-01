@@ -1,0 +1,33 @@
+<div class="home-container" style="margin-bottom: 2rem;">
+  <div class="hero text-center">
+    <h1>Find Your Perfect Car</h1>
+    <p class="subtitle">Answer 5 simple questions to get your personalized car shortlist in less than 60 seconds.</p>
+    <button (click)="startMatching()" class="btn-primary start-btn">Start Matching</button>
+  </div>
+
+  <div class="how-it-works card text-center">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-icon icon-blue">1</div>
+        <p>Answer Questions</p>
+      </div>
+      <div class="step">
+        <div class="step-icon icon-purple">2</div>
+        <p>AI Matches Cars</p>
+      </div>
+      <div class="step">
+        <div class="step-icon icon-green">3</div>
+        <p>Compare & Decide</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="showQuiz" id="quiz-section" class="slide-section" style="padding-top: 1rem; margin-bottom: 2rem;">
+  <app-quiz (quizCompleted)="onQuizCompleted()"></app-quiz>
+</div>
+
+<div *ngIf="showResult" id="result-section" class="slide-section" style="padding-top: 1rem;">
+  <app-result (restart)="onRestart()"></app-result>
+</div>

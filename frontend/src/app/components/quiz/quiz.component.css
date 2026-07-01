@@ -1,0 +1,319 @@
+.quiz-wrapper {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.quiz-header {
+  margin-bottom: 3rem;
+}
+
+.quiz-card {
+  padding: 2.5rem;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.section-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Progress Bar */
+.progress-container {
+  margin-bottom: 2.5rem;
+}
+
+.progress-bar {
+  height: 6px;
+  background-color: var(--border-color);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--primary-color);
+  border-radius: 3px;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.step-text {
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+}
+
+.step-title {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.options-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.grid-5 { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+
+/* Choice Cards */
+.choice-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  border: 2px solid var(--border-color);
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  background-color: var(--surface-color);
+  user-select: none;
+}
+
+.choice-card input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.choice-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s ease;
+}
+
+.choice-icon .flaticon-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+  transition: transform 0.2s ease;
+}
+
+.choice-card:hover .flaticon-img {
+  transform: scale(1.1);
+}
+
+.choice-label {
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-align: center;
+  color: var(--text-primary);
+  transition: color 0.2s ease;
+}
+
+.choice-card:hover {
+  border-color: rgba(255, 90, 54, 0.4);
+  background-color: var(--background-color);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.choice-card:hover .choice-icon {
+  transform: scale(1.15);
+}
+
+/* Selected State */
+.choice-card.selected {
+  border-color: var(--primary-color);
+  background-color: var(--primary-light);
+  box-shadow: 0 0 0 1px var(--primary-color), var(--shadow-sm);
+}
+
+.choice-card.selected .choice-label {
+  color: var(--primary-color);
+}
+
+
+
+/* Range Slider Custom Styling */
+.slider-container {
+  background-color: var(--background-color);
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.slider-header {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.slider-value {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--primary-color);
+}
+
+.relative-slider {
+  position: relative;
+  height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.slider-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background-color: #E2E8F0;
+  border-radius: 4px;
+}
+
+.slider-highlight {
+  position: absolute;
+  height: 8px;
+  background-color: var(--primary-color);
+  border-radius: 4px;
+  z-index: 10;
+}
+
+.range-input {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.range-input::-webkit-slider-thumb {
+  appearance: none;
+  pointer-events: auto;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--surface-color);
+  border: 3px solid var(--primary-color);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* Submit Actions */
+.actions-section {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 1.25rem;
+  font-size: 1.25rem;
+  border-radius: 12px;
+}
+
+.loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.spinner {
+  width: 1.5rem;
+  height: 1.5rem;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.step-container {
+  display: none;
+  opacity: 0;
+}
+
+.step-container.active {
+  display: flex;
+  animation: slideInFade 0.5s cubic-bezier(0.175, 0.885, 0.32, 1) forwards;
+}
+
+@keyframes slideInFade {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .grid-4, .grid-5, .grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  }
+  .quiz-card {
+    padding: 1.5rem;
+  }
+  .section-header h3 {
+    font-size: 1.25rem;
+  }
+  .choice-card {
+    padding: 1rem;
+  }
+  .choice-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 0.5rem;
+  }
+  .choice-label {
+    font-size: 0.875rem;
+  }
+  .slider-container {
+    padding: 1rem;
+  }
+}
+

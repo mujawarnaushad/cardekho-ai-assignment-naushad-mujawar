@@ -1,0 +1,303 @@
+<div class="quiz-wrapper">
+  <!-- Header -->
+  <div class="quiz-header text-center">
+    <h2>Find Your Perfect Drive</h2>
+    <p class="subtitle">
+      Tell us what matters most, and our AI will curate the ideal vehicle recommendations for your lifestyle.
+    </p>
+  </div>
+
+  <!-- Main Wizard Card -->
+  <div class="card quiz-card">
+    
+    <!-- Gamified Progress Bar -->
+    <div class="progress-container">
+      <div style="position: relative; margin-bottom: 0.75rem;">
+        <img src="https://img.icons8.com/color/48/suv.png" alt="Progress Car" 
+             style="position: absolute; top: -28px; transform: translateX(-50%); transition: left 0.5s cubic-bezier(0.4, 0, 0.2, 1); width: 32px; height: 32px; z-index: 10;"
+             [style.left]="((currentStep / totalSteps) * 100) + '%'">
+        <div class="progress-bar" style="margin-bottom: 0;">
+          <div class="progress-fill" [style.width]="((currentStep / totalSteps) * 100) + '%'"></div>
+        </div>
+      </div>
+      <div class="progress-labels">
+        <span class="step-text">Step {{currentStep}} of {{totalSteps}}</span>
+        <span class="step-title" *ngIf="currentStep === 1">Budget</span>
+        <span class="step-title" *ngIf="currentStep === 2">Fuel Type</span>
+        <span class="step-title" *ngIf="currentStep === 3">Usage</span>
+        <span class="step-title" *ngIf="currentStep === 4">Priority</span>
+        <span class="step-title" *ngIf="currentStep === 5">Family Size</span>
+      </div>
+    </div>
+
+    <form (ngSubmit)="onSubmit()" #quizForm="ngForm" class="quiz-form">
+      
+      <!-- ================= BUDGET ================= -->
+      <div class="form-section step-container" *ngIf="currentStep === 1" [class.active]="currentStep === 1">
+        <div class="section-header">
+          <h3>Maximum Budget</h3>
+        </div>
+        
+        <div class="options-grid grid-4">
+          <!-- Under 10L -->
+          <label class="choice-card" [class.selected]="request.budget === 1000000" (click)="selectOptionAndNext()">
+            <input type="radio" name="budget" [value]="1000000" [(ngModel)]="request.budget" required>
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/money.png" alt="Piggy Bank" class="flaticon-img">
+            </div>
+            <span class="choice-label">&lt; 10 Lakhs</span>
+          </label>
+
+          <!-- 10-15L -->
+          <label class="choice-card" [class.selected]="request.budget === 1500000" (click)="selectOptionAndNext()">
+            <input type="radio" name="budget" [value]="1500000" [(ngModel)]="request.budget">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/coins.png" alt="Coins" class="flaticon-img">
+            </div>
+            <span class="choice-label">10 - 15 Lakhs</span>
+          </label>
+
+          <!-- 15-25L -->
+          <label class="choice-card" [class.selected]="request.budget === 2500000" (click)="selectOptionAndNext()">
+            <input type="radio" name="budget" [value]="2500000" [(ngModel)]="request.budget">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/money-bag.png" alt="Money Bag" class="flaticon-img">
+            </div>
+            <span class="choice-label">15 - 25 Lakhs</span>
+          </label>
+
+          <!-- 25+ L -->
+          <label class="choice-card" [class.selected]="request.budget === 5000000" (click)="selectOptionAndNext()">
+            <input type="radio" name="budget" [value]="5000000" [(ngModel)]="request.budget">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/diamond.png" alt="Diamond" class="flaticon-img">
+            </div>
+            <span class="choice-label">25+ Lakhs</span>
+          </label>
+        </div>
+      </div>
+
+
+      <!-- ================= FUEL TYPE ================= -->
+      <div class="form-section step-container" *ngIf="currentStep === 2" [class.active]="currentStep === 2">
+        <div class="section-header">
+          <h3>Preferred Fuel Type</h3>
+        </div>
+        
+        <div class="options-grid grid-4">
+          <!-- Petrol -->
+          <label class="choice-card" [class.selected]="request.fuel === 'PETROL'" (click)="selectOptionAndNext()">
+            <input type="radio" name="fuel" value="PETROL" [(ngModel)]="request.fuel" required>
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/gas-station.png" alt="Petrol" class="flaticon-img">
+            </div>
+            <span class="choice-label">Petrol</span>
+          </label>
+
+          <!-- Diesel -->
+          <label class="choice-card" [class.selected]="request.fuel === 'DIESEL'" (click)="selectOptionAndNext()">
+            <input type="radio" name="fuel" value="DIESEL" [(ngModel)]="request.fuel">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/gas-pump.png" alt="Diesel" class="flaticon-img">
+            </div>
+            <span class="choice-label">Diesel</span>
+          </label>
+
+          <!-- Electric (EV) -->
+          <label class="choice-card" [class.selected]="request.fuel === 'EV'" (click)="selectOptionAndNext()">
+            <input type="radio" name="fuel" value="EV" [(ngModel)]="request.fuel">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/lightning-bolt.png" alt="EV" class="flaticon-img">
+            </div>
+            <span class="choice-label">Electric (EV)</span>
+          </label>
+
+          <!-- Any -->
+          <label class="choice-card" [class.selected]="request.fuel === 'ANY'" (click)="selectOptionAndNext()">
+            <input type="radio" name="fuel" value="ANY" [(ngModel)]="request.fuel">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/infinity.png" alt="Any Fuel" class="flaticon-img">
+            </div>
+            <span class="choice-label">Any</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- ================= PRIMARY USAGE ================= -->
+      <div class="form-section step-container" *ngIf="currentStep === 3" [class.active]="currentStep === 3">
+        <div class="section-header">
+          <h3>Primary Usage</h3>
+        </div>
+        
+        <div class="options-grid grid-4">
+          <!-- City -->
+          <label class="choice-card" [class.selected]="request.usage === 'City Driving'" (click)="selectOptionAndNext()">
+            <input type="radio" name="usage" value="City Driving" [(ngModel)]="request.usage" required>
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/city-buildings.png" alt="City" class="flaticon-img">
+            </div>
+            <span class="choice-label">City Commute</span>
+          </label>
+
+          <!-- Highway -->
+          <label class="choice-card" [class.selected]="request.usage === 'Highway Cruising'" (click)="selectOptionAndNext()">
+            <input type="radio" name="usage" value="Highway Cruising" [(ngModel)]="request.usage">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/highway.png" alt="Highway" class="flaticon-img">
+            </div>
+            <span class="choice-label">Highway Cruising</span>
+          </label>
+
+          <!-- Family Trips -->
+          <label class="choice-card" [class.selected]="request.usage === 'Family Trips'" (click)="selectOptionAndNext()">
+            <input type="radio" name="usage" value="Family Trips" [(ngModel)]="request.usage">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/family.png" alt="Family" class="flaticon-img">
+            </div>
+            <span class="choice-label">Family Trips</span>
+          </label>
+
+          <!-- Office Daily -->
+          <label class="choice-card" [class.selected]="request.usage === 'Office Daily'" (click)="selectOptionAndNext()">
+            <input type="radio" name="usage" value="Office Daily" [(ngModel)]="request.usage">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/briefcase.png" alt="Office" class="flaticon-img">
+            </div>
+            <span class="choice-label">Office Daily</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- ================= TOP PRIORITY ================= -->
+      <div class="form-section step-container" *ngIf="currentStep === 4" [class.active]="currentStep === 4">
+        <div class="section-header">
+          <h3>Top Priority</h3>
+        </div>
+        
+        <div class="options-grid grid-5">
+          <!-- Mileage -->
+          <label class="choice-card" [class.selected]="request.priority === 'MILEAGE'" (click)="selectOptionAndNext()">
+            <input type="radio" name="priority" value="MILEAGE" [(ngModel)]="request.priority" required>
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/speedometer.png" alt="Mileage" class="flaticon-img">
+            </div>
+            <span class="choice-label">Mileage</span>
+          </label>
+
+          <!-- Safety -->
+          <label class="choice-card" [class.selected]="request.priority === 'SAFETY'" (click)="selectOptionAndNext()">
+            <input type="radio" name="priority" value="SAFETY" [(ngModel)]="request.priority">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/shield.png" alt="Safety" class="flaticon-img">
+            </div>
+            <span class="choice-label">Safety</span>
+          </label>
+
+          <!-- Performance -->
+          <label class="choice-card" [class.selected]="request.priority === 'PERFORMANCE'" (click)="selectOptionAndNext()">
+            <input type="radio" name="priority" value="PERFORMANCE" [(ngModel)]="request.priority">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/engine.png" alt="Performance" class="flaticon-img">
+            </div>
+            <span class="choice-label">Performance</span>
+          </label>
+
+          <!-- Comfort -->
+          <label class="choice-card" [class.selected]="request.priority === 'COMFORT'" (click)="selectOptionAndNext()">
+            <input type="radio" name="priority" value="COMFORT" [(ngModel)]="request.priority">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/sofa.png" alt="Comfort" class="flaticon-img">
+            </div>
+            <span class="choice-label">Comfort</span>
+          </label>
+
+          <!-- Low Maintenance -->
+          <label class="choice-card" [class.selected]="request.priority === 'MAINTENANCE'" (click)="selectOptionAndNext()">
+            <input type="radio" name="priority" value="MAINTENANCE" [(ngModel)]="request.priority">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/maintenance.png" alt="Maintenance" class="flaticon-img">
+            </div>
+            <span class="choice-label">Maintenance</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- ================= FAMILY MEMBERS ================= -->
+      <div class="form-section step-container" *ngIf="currentStep === 5" [class.active]="currentStep === 5">
+        <div class="section-header">
+          <h3>Family Members</h3>
+        </div>
+        
+        <div class="options-grid grid-3">
+          <!-- 1 - 2 -->
+          <label class="choice-card" [class.selected]="request.members === 2">
+            <input type="radio" name="members" [value]="2" [(ngModel)]="request.members" required>
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/sedan.png" alt="Coupe" class="flaticon-img">
+            </div>
+            <span class="choice-label">1 - 2 (Coupe)</span>
+          </label>
+
+          <!-- 3 - 5 -->
+          <label class="choice-card" [class.selected]="request.members === 5">
+            <input type="radio" name="members" [value]="5" [(ngModel)]="request.members">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/suv.png" alt="SUV" class="flaticon-img">
+            </div>
+            <span class="choice-label">3 - 5 (SUV)</span>
+          </label>
+
+          <!-- 6+ -->
+          <label class="choice-card" [class.selected]="request.members === 7">
+            <input type="radio" name="members" [value]="7" [(ngModel)]="request.members">
+            <div class="choice-icon">
+              <img src="https://img.icons8.com/color/96/van.png" alt="Minivan" class="flaticon-img">
+            </div>
+            <span class="choice-label">6+ (Minivan)</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- ================= ACTIONS / NAVIGATION ================= -->
+      <div class="actions-section flex justify-between items-center mt-8 gap-4">
+        
+        <button type="button" 
+                class="btn-outline back-btn flex items-center justify-center" 
+                (click)="prevStep()" 
+                *ngIf="currentStep > 1 && !isLoading"
+                style="padding: 0.75rem 1.5rem; border-radius: 12px; font-weight: 600;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.5rem;"><path d="m15 18-6-6 6-6"/></svg>
+          Back
+        </button>
+        <div class="flex-grow"></div>
+
+        <!-- Next Button -->
+        <button type="button" 
+                class="btn-primary next-btn flex items-center justify-center" 
+                (click)="nextStep()" 
+                *ngIf="currentStep < totalSteps && !isLoading"
+                style="padding: 0.75rem 2rem; border-radius: 12px; font-weight: 600;">
+          Next
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 0.5rem;"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+
+        <!-- Final Submit -->
+        <button type="submit" 
+                class="btn-primary flex items-center justify-center"
+                style="padding: 0.75rem 2rem; border-radius: 12px; font-weight: 600;"
+                *ngIf="currentStep === totalSteps"
+                [disabled]="!quizForm.valid || isLoading">
+          <span *ngIf="!isLoading">Find My Dream Car</span>
+          <span *ngIf="isLoading" class="loading-state">
+            <svg class="spinner" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+            Analyzing Options...
+          </span>
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>
