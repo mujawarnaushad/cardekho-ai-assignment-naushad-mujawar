@@ -18,14 +18,14 @@ export class HomeComponent {
   startMatching() {
     this.showQuiz = true;
     setTimeout(() => {
-      document.getElementById('quiz-section')?.scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('quiz-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 100);
   }
 
   onQuizCompleted() {
     this.showResult = true;
     setTimeout(() => {
-      document.getElementById('result-section')?.scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('result-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 100);
   }
 

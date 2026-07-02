@@ -21,17 +21,16 @@ The AI (me, Antigravity) generated the entire boilerplate, entity models, REST c
 3. **Advanced Filtering:** Allow users to tweak their answers on the results page and instantly update the recommendations.
 4. **Dealer Integration:** A "Contact Dealer" button for the top picks.
 
-## How to Run (Single-command Setup)
-To meet the hard constraint of running in under 2 minutes, the project is configured with `docker-compose` and an embedded H2 database (so no external database setup is required).
+## How to Run
 
-1. Make sure you have Docker Desktop running.
-2. From the root directory (`cardekho`), run:
-   ```bash
-   docker compose up --build
-   ```
-3. Wait for the containers to start. The initial build might take a minute, but it guarantees a clean run everywhere.
+For a completely automated setup, just double-click the batch file in the root directory:
+
+1. Double-click **`start-project.bat`**.
+2. The script will automatically detect the backend/frontend folders, install any missing dependencies, and launch both applications in separate command prompt windows.
+3. The backend API is available at: [http://localhost:8080/api](http://localhost:8080/api)
 4. Open the frontend: [http://localhost:4200](http://localhost:4200)
-5. The backend API is available at: [http://localhost:8080/api](http://localhost:8080/api)
 
-*(Note: The embedded H2 database is automatically seeded with Indian car data on startup via `DataSeeder.java`).*
+To safely stop the servers and close the windows, double-click **`stop-project.bat`**.
+
+*(Note: The JSON-based data store is automatically loaded on startup).*
 

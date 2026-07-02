@@ -1,7 +1,6 @@
 <div class="compare-container">
   <div class="header text-center">
     <h2>Compare Your Options</h2>
-    <a routerLink="/result" class="back-link">← Back to Results</a>
   </div>
 
   <div class="card overflow-auto" *ngIf="recommendations.length > 0">
@@ -46,12 +45,13 @@
     </table>
   </div>
   
-  <div class="actions text-center" *ngIf="recommendations.length > 0">
-    <a routerLink="/quiz" class="btn-primary">Start New Search</a>
+  <div class="actions text-center mt-4" *ngIf="recommendations.length > 0">
+    <a (click)="onRestart()" class="btn-primary" style="cursor: pointer;">Start New Search</a>
   </div>
 
   <div class="no-results text-center" *ngIf="recommendations.length === 0">
     <h2>No cars to compare.</h2>
-    <a routerLink="/quiz" class="btn-primary">Go to Quiz</a>
+    <p class="subtitle">Complete the quiz to see side-by-side comparisons of your top matches.</p>
+    <a (click)="onRestart()" class="btn-primary" style="cursor: pointer;">Go to Quiz</a>
   </div>
 </div>

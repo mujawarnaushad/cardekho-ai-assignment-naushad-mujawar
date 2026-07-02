@@ -1,0 +1,2507 @@
+{
+  "cars" : [ {
+    "id" : 1,
+    "make" : "Hyundai",
+    "model" : "Creta",
+    "variantName" : "SX",
+    "price" : 1500000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 16.8,
+    "safetyRating" : 4,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Hyundai/Creta/10495/1705465218824/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 991163100 ]
+  }, {
+    "id" : 2,
+    "make" : "Kia",
+    "model" : "Seltos",
+    "variantName" : "HTX",
+    "price" : 1520000.0,
+    "fuelType" : "DIESEL",
+    "mileage" : 19.1,
+    "safetyRating" : 3,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Kia/Seltos/10470/1688452404374/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 991163100 ]
+  }, {
+    "id" : 3,
+    "make" : "Tata",
+    "model" : "Nexon",
+    "variantName" : "Creative",
+    "price" : 1150000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 17.4,
+    "safetyRating" : 5,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Tata/Nexon/11104/1697697223126/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 991163100 ]
+  }, {
+    "id" : 4,
+    "make" : "Maruti",
+    "model" : "Brezza",
+    "variantName" : "ZXI",
+    "price" : 1100000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 19.8,
+    "safetyRating" : 4,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Maruti/Brezza/8679/1675858641974/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 991163100 ]
+  }, {
+    "id" : 5,
+    "make" : "Honda",
+    "model" : "City",
+    "variantName" : "V",
+    "price" : 1200000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 17.8,
+    "safetyRating" : 4,
+    "bodyType" : "SEDAN",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Honda/City/9710/1677914238515/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 991163100 ]
+  }, {
+    "id" : 6,
+    "make" : "Mahindra",
+    "model" : "XUV700",
+    "variantName" : "AX7",
+    "price" : 2000000.0,
+    "fuelType" : "DIESEL",
+    "mileage" : 15.0,
+    "safetyRating" : 5,
+    "bodyType" : "SUV",
+    "seatCount" : 7,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Mahindra/XUV700/8627/1628766155940/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 991163100 ]
+  }, {
+    "id" : 7,
+    "make" : "Toyota",
+    "model" : "Hyryder",
+    "variantName" : "G Hybrid",
+    "price" : 1800000.0,
+    "fuelType" : "HYBRID",
+    "mileage" : 27.9,
+    "safetyRating" : 4,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Toyota/Urban-Cruiser-Hyryder/9130/1665042457850/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 991163100 ]
+  }, {
+    "id" : 8,
+    "make" : "MG",
+    "model" : "Astor",
+    "variantName" : "Smart",
+    "price" : 1400000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 14.5,
+    "safetyRating" : 4,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/MG/Astor/8615/1633590059530/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 9,
+    "make" : "Hyundai",
+    "model" : "i20",
+    "variantName" : "Asta",
+    "price" : 900000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 20.0,
+    "safetyRating" : 3,
+    "bodyType" : "HATCHBACK",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Hyundai/i20/10850/1694154944598/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 10,
+    "make" : "Maruti",
+    "model" : "Swift",
+    "variantName" : "ZXI",
+    "price" : 800000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 22.3,
+    "safetyRating" : 2,
+    "bodyType" : "HATCHBACK",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Maruti/Swift/11494/1715243176043/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 11,
+    "make" : "Tata",
+    "model" : "Punch",
+    "variantName" : "Accomplished",
+    "price" : 750000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 20.0,
+    "safetyRating" : 5,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Tata/Punch/11516/1714457636166/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 12,
+    "make" : "Mahindra",
+    "model" : "Scorpio-N",
+    "variantName" : "Z8",
+    "price" : 1900000.0,
+    "fuelType" : "DIESEL",
+    "mileage" : 14.0,
+    "safetyRating" : 5,
+    "bodyType" : "SUV",
+    "seatCount" : 7,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Mahindra/Scorpio-N/8966/1656336338549/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 13,
+    "make" : "Kia",
+    "model" : "Carens",
+    "variantName" : "Luxury",
+    "price" : 1600000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 16.2,
+    "safetyRating" : 3,
+    "bodyType" : "MUV",
+    "seatCount" : 7,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Kia/Carens/10364/1680517595701/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 14,
+    "make" : "Toyota",
+    "model" : "Innova Crysta",
+    "variantName" : "GX",
+    "price" : 2000000.0,
+    "fuelType" : "DIESEL",
+    "mileage" : 15.6,
+    "safetyRating" : 5,
+    "bodyType" : "MUV",
+    "seatCount" : 7,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Toyota/Innova-Crysta/10188/1681285223075/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 15,
+    "make" : "Tata",
+    "model" : "Tiago EV",
+    "variantName" : "XZ+",
+    "price" : 1000000.0,
+    "fuelType" : "EV",
+    "mileage" : 315.0,
+    "safetyRating" : 4,
+    "bodyType" : "HATCHBACK",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Tata/Tiago-EV/9324/1664364175376/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 16,
+    "make" : "Mahindra",
+    "model" : "Thar",
+    "variantName" : "LX 4-Str Hard Top",
+    "price" : 1550000.0,
+    "fuelType" : "DIESEL",
+    "mileage" : 15.2,
+    "safetyRating" : 4,
+    "bodyType" : "SUV",
+    "seatCount" : 4,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Mahindra/Thar/11644/1712217688226/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 17,
+    "make" : "Hyundai",
+    "model" : "Verna",
+    "variantName" : "SX",
+    "price" : 1600000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 20.6,
+    "safetyRating" : 5,
+    "bodyType" : "SEDAN",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Hyundai/Verna/9418/1679469796016/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 18,
+    "make" : "Tata",
+    "model" : "Safari",
+    "variantName" : "Accomplished",
+    "price" : 2200000.0,
+    "fuelType" : "DIESEL",
+    "mileage" : 16.3,
+    "safetyRating" : 5,
+    "bodyType" : "SUV",
+    "seatCount" : 7,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Tata/Safari/11105/1697525381657/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 19,
+    "make" : "Maruti",
+    "model" : "Grand Vitara",
+    "variantName" : "Alpha Plus Hybrid",
+    "price" : 1900000.0,
+    "fuelType" : "HYBRID",
+    "mileage" : 27.97,
+    "safetyRating" : 4,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Maruti/Grand-Vitara/9174/1664278453479/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 20,
+    "make" : "Kia",
+    "model" : "Sonet",
+    "variantName" : "HTX",
+    "price" : 1250000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 18.4,
+    "safetyRating" : 3,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Kia/Sonet/11099/1703223048924/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 21,
+    "make" : "Toyota",
+    "model" : "Fortuner",
+    "variantName" : "Legender",
+    "price" : 4300000.0,
+    "fuelType" : "DIESEL",
+    "mileage" : 10.0,
+    "safetyRating" : 5,
+    "bodyType" : "SUV",
+    "seatCount" : 7,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Toyota/Fortuner/8241/1609921660871/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 22,
+    "make" : "Mahindra",
+    "model" : "XUV300",
+    "variantName" : "W8",
+    "price" : 1200000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 17.0,
+    "safetyRating" : 5,
+    "bodyType" : "SUV",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Mahindra/XUV300/10571/1689658742138/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  }, {
+    "id" : 23,
+    "make" : "Honda",
+    "model" : "Amaze",
+    "variantName" : "VX",
+    "price" : 950000.0,
+    "fuelType" : "PETROL",
+    "mileage" : 18.6,
+    "safetyRating" : 4,
+    "bodyType" : "SEDAN",
+    "seatCount" : 5,
+    "imageUrl" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Honda/Amaze/10502/1689759368383/front-left-side-47.jpg",
+    "year" : 2023,
+    "primaryUsageFit" : null,
+    "topPriorityFit" : null,
+    "priceDisplay" : null,
+    "priceSegment" : null,
+    "createdAt" : [ 2026, 7, 2, 11, 37, 23, 993192800 ]
+  } ],
+  "userSearches" : [ {
+    "id" : 1,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 11, 46, 21, 551755300 ]
+  }, {
+    "id" : 2,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 11, 50, 57, 754615000 ]
+  }, {
+    "id" : 3,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 11, 54, 37, 303543200 ]
+  }, {
+    "id" : 4,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 16, 26, 22489900 ]
+  }, {
+    "id" : 5,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 20, 51, 125281200 ]
+  }, {
+    "id" : 6,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 41, 596503200 ]
+  }, {
+    "id" : 7,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 41, 832236600 ]
+  }, {
+    "id" : 8,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 208018900 ]
+  }, {
+    "id" : 9,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 408979900 ]
+  }, {
+    "id" : 10,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 599953700 ]
+  }, {
+    "id" : 11,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 822726700 ]
+  }, {
+    "id" : 12,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 50, 313212700 ]
+  }, {
+    "id" : 13,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 50, 966873000 ]
+  }, {
+    "id" : 14,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 146838200 ]
+  }, {
+    "id" : 15,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 364237800 ]
+  }, {
+    "id" : 16,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 581816500 ]
+  }, {
+    "id" : 17,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 766753400 ]
+  }, {
+    "id" : 18,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 23, 47, 812641900 ]
+  }, {
+    "id" : 19,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 23, 47, 992158900 ]
+  }, {
+    "id" : 20,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 23, 48, 224668300 ]
+  }, {
+    "id" : 21,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 23, 48, 923946100 ]
+  }, {
+    "id" : 22,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 94346000 ]
+  }, {
+    "id" : 23,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 272397900 ]
+  }, {
+    "id" : 24,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 472554000 ]
+  }, {
+    "id" : 25,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 697445700 ]
+  }, {
+    "id" : 26,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 33, 762483600 ]
+  }, {
+    "id" : 27,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 314562200 ]
+  }, {
+    "id" : 28,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 538674400 ]
+  }, {
+    "id" : 29,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 952595300 ]
+  }, {
+    "id" : 30,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 147527700 ]
+  }, {
+    "id" : 31,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 315487400 ]
+  }, {
+    "id" : 32,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 482845000 ]
+  }, {
+    "id" : 33,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 671133300 ]
+  }, {
+    "id" : 34,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 844404200 ]
+  }, {
+    "id" : 35,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 13738800 ]
+  }, {
+    "id" : 36,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 205952300 ]
+  }, {
+    "id" : 37,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 432959000 ]
+  }, {
+    "id" : 38,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 26, 1, 53087200 ]
+  }, {
+    "id" : 39,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 26, 9, 509860000 ]
+  }, {
+    "id" : 40,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 27, 37, 269478200 ]
+  }, {
+    "id" : 41,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 22, 511067100 ]
+  }, {
+    "id" : 42,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 517350600 ]
+  }, {
+    "id" : 43,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 697420900 ]
+  }, {
+    "id" : 44,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 907274200 ]
+  }, {
+    "id" : 45,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 132767900 ]
+  }, {
+    "id" : 46,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 590519300 ]
+  }, {
+    "id" : 47,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 782070900 ]
+  }, {
+    "id" : 48,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 951617300 ]
+  }, {
+    "id" : 49,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 31, 143671700 ]
+  }, {
+    "id" : 50,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 31, 365456000 ]
+  }, {
+    "id" : 51,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 32, 833619200 ]
+  }, {
+    "id" : 52,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 13958400 ]
+  }, {
+    "id" : 53,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 193835900 ]
+  }, {
+    "id" : 54,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 368026700 ]
+  }, {
+    "id" : 55,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 589121200 ]
+  }, {
+    "id" : 56,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 31, 17, 604899200 ]
+  }, {
+    "id" : 57,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 31, 25, 541769500 ]
+  }, {
+    "id" : 58,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 31, 25, 768641400 ]
+  }, {
+    "id" : 59,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 31, 26, 79701100 ]
+  }, {
+    "id" : 60,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 31, 26, 701897400 ]
+  }, {
+    "id" : 61,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 31, 37, 711481200 ]
+  }, {
+    "id" : 62,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 31, 37, 896880200 ]
+  }, {
+    "id" : 63,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 308432000 ]
+  }, {
+    "id" : 64,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 488841100 ]
+  }, {
+    "id" : 65,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 694868700 ]
+  }, {
+    "id" : 66,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 34, 31, 489441100 ]
+  }, {
+    "id" : 67,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 34, 31, 708907900 ]
+  }, {
+    "id" : 68,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 281235500 ]
+  }, {
+    "id" : 69,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 425570100 ]
+  }, {
+    "id" : 70,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 643706000 ]
+  }, {
+    "id" : 71,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 35, 8, 228650400 ]
+  }, {
+    "id" : 72,
+    "budget" : 1500000.0,
+    "fuel" : "PETROL",
+    "priority" : "MILEAGE",
+    "usageType" : "City Driving",
+    "members" : 2,
+    "createdAt" : [ 2026, 7, 2, 12, 35, 15, 925668800 ]
+  } ],
+  "recommendationLogs" : [ {
+    "id" : 1,
+    "searchId" : 1,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 11, 46, 21, 610404500 ]
+  }, {
+    "id" : 2,
+    "searchId" : 1,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 11, 46, 21, 615961300 ]
+  }, {
+    "id" : 3,
+    "searchId" : 1,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 11, 46, 21, 615961300 ]
+  }, {
+    "id" : 4,
+    "searchId" : 2,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 11, 50, 57, 809078800 ]
+  }, {
+    "id" : 5,
+    "searchId" : 2,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 11, 50, 57, 813110200 ]
+  }, {
+    "id" : 6,
+    "searchId" : 2,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 11, 50, 57, 815940900 ]
+  }, {
+    "id" : 7,
+    "searchId" : 3,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 11, 54, 37, 306241100 ]
+  }, {
+    "id" : 8,
+    "searchId" : 3,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 11, 54, 37, 311968000 ]
+  }, {
+    "id" : 9,
+    "searchId" : 3,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 11, 54, 37, 314012400 ]
+  }, {
+    "id" : 10,
+    "searchId" : 4,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 16, 26, 80484100 ]
+  }, {
+    "id" : 11,
+    "searchId" : 4,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 16, 26, 85230300 ]
+  }, {
+    "id" : 12,
+    "searchId" : 4,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 16, 26, 90102400 ]
+  }, {
+    "id" : 13,
+    "searchId" : 5,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 20, 51, 174221400 ]
+  }, {
+    "id" : 14,
+    "searchId" : 5,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 20, 51, 174221400 ]
+  }, {
+    "id" : 15,
+    "searchId" : 5,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 20, 51, 183404400 ]
+  }, {
+    "id" : 16,
+    "searchId" : 6,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 41, 602161500 ]
+  }, {
+    "id" : 17,
+    "searchId" : 6,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 41, 606939200 ]
+  }, {
+    "id" : 18,
+    "searchId" : 6,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 41, 609502500 ]
+  }, {
+    "id" : 19,
+    "searchId" : 7,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 41, 832236600 ]
+  }, {
+    "id" : 20,
+    "searchId" : 7,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 41, 832236600 ]
+  }, {
+    "id" : 21,
+    "searchId" : 7,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 41, 832236600 ]
+  }, {
+    "id" : 22,
+    "searchId" : 8,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 208018900 ]
+  }, {
+    "id" : 23,
+    "searchId" : 8,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 208018900 ]
+  }, {
+    "id" : 24,
+    "searchId" : 8,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 212087700 ]
+  }, {
+    "id" : 25,
+    "searchId" : 9,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 412000200 ]
+  }, {
+    "id" : 26,
+    "searchId" : 9,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 413038800 ]
+  }, {
+    "id" : 27,
+    "searchId" : 9,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 413038800 ]
+  }, {
+    "id" : 28,
+    "searchId" : 10,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 601969500 ]
+  }, {
+    "id" : 29,
+    "searchId" : 10,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 601969500 ]
+  }, {
+    "id" : 30,
+    "searchId" : 10,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 601969500 ]
+  }, {
+    "id" : 31,
+    "searchId" : 11,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 822726700 ]
+  }, {
+    "id" : 32,
+    "searchId" : 11,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 825743700 ]
+  }, {
+    "id" : 33,
+    "searchId" : 11,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 49, 825743700 ]
+  }, {
+    "id" : 34,
+    "searchId" : 12,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 50, 317918400 ]
+  }, {
+    "id" : 35,
+    "searchId" : 12,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 50, 320189000 ]
+  }, {
+    "id" : 36,
+    "searchId" : 12,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 50, 321916000 ]
+  }, {
+    "id" : 37,
+    "searchId" : 13,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 50, 966873000 ]
+  }, {
+    "id" : 38,
+    "searchId" : 13,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 50, 966873000 ]
+  }, {
+    "id" : 39,
+    "searchId" : 13,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 50, 966873000 ]
+  }, {
+    "id" : 40,
+    "searchId" : 14,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 148644900 ]
+  }, {
+    "id" : 41,
+    "searchId" : 14,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 148644900 ]
+  }, {
+    "id" : 42,
+    "searchId" : 14,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 148644900 ]
+  }, {
+    "id" : 43,
+    "searchId" : 15,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 368211700 ]
+  }, {
+    "id" : 44,
+    "searchId" : 15,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 368211700 ]
+  }, {
+    "id" : 45,
+    "searchId" : 15,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 370281200 ]
+  }, {
+    "id" : 46,
+    "searchId" : 16,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 584035300 ]
+  }, {
+    "id" : 47,
+    "searchId" : 16,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 584035300 ]
+  }, {
+    "id" : 48,
+    "searchId" : 16,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 584035300 ]
+  }, {
+    "id" : 49,
+    "searchId" : 17,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 769618200 ]
+  }, {
+    "id" : 50,
+    "searchId" : 17,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 772055600 ]
+  }, {
+    "id" : 51,
+    "searchId" : 17,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 22, 51, 772055600 ]
+  }, {
+    "id" : 52,
+    "searchId" : 18,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 47, 812641900 ]
+  }, {
+    "id" : 53,
+    "searchId" : 18,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 47, 817572900 ]
+  }, {
+    "id" : 54,
+    "searchId" : 18,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 47, 819384700 ]
+  }, {
+    "id" : 55,
+    "searchId" : 19,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 47, 992158900 ]
+  }, {
+    "id" : 56,
+    "searchId" : 19,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 47, 992158900 ]
+  }, {
+    "id" : 57,
+    "searchId" : 19,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 48, 2488000 ]
+  }, {
+    "id" : 58,
+    "searchId" : 20,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 48, 226693600 ]
+  }, {
+    "id" : 59,
+    "searchId" : 20,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 48, 227640800 ]
+  }, {
+    "id" : 60,
+    "searchId" : 20,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 48, 227640800 ]
+  }, {
+    "id" : 61,
+    "searchId" : 21,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 48, 926034000 ]
+  }, {
+    "id" : 62,
+    "searchId" : 21,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 48, 926034000 ]
+  }, {
+    "id" : 63,
+    "searchId" : 21,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 48, 926034000 ]
+  }, {
+    "id" : 64,
+    "searchId" : 22,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 94346000 ]
+  }, {
+    "id" : 65,
+    "searchId" : 22,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 100148200 ]
+  }, {
+    "id" : 66,
+    "searchId" : 22,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 100148200 ]
+  }, {
+    "id" : 67,
+    "searchId" : 23,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 272397900 ]
+  }, {
+    "id" : 68,
+    "searchId" : 23,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 279409700 ]
+  }, {
+    "id" : 69,
+    "searchId" : 23,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 282621400 ]
+  }, {
+    "id" : 70,
+    "searchId" : 24,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 475668800 ]
+  }, {
+    "id" : 71,
+    "searchId" : 24,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 476294700 ]
+  }, {
+    "id" : 72,
+    "searchId" : 24,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 477174200 ]
+  }, {
+    "id" : 73,
+    "searchId" : 25,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 697445700 ]
+  }, {
+    "id" : 74,
+    "searchId" : 25,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 703676600 ]
+  }, {
+    "id" : 75,
+    "searchId" : 25,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 23, 49, 707081200 ]
+  }, {
+    "id" : 76,
+    "searchId" : 26,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 33, 765778300 ]
+  }, {
+    "id" : 77,
+    "searchId" : 26,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 33, 765778300 ]
+  }, {
+    "id" : 78,
+    "searchId" : 26,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 33, 770846900 ]
+  }, {
+    "id" : 79,
+    "searchId" : 27,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 316115400 ]
+  }, {
+    "id" : 80,
+    "searchId" : 27,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 317242400 ]
+  }, {
+    "id" : 81,
+    "searchId" : 27,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 318805500 ]
+  }, {
+    "id" : 82,
+    "searchId" : 28,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 540690300 ]
+  }, {
+    "id" : 83,
+    "searchId" : 28,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 541757800 ]
+  }, {
+    "id" : 84,
+    "searchId" : 28,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 543517200 ]
+  }, {
+    "id" : 85,
+    "searchId" : 29,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 953926000 ]
+  }, {
+    "id" : 86,
+    "searchId" : 29,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 957363000 ]
+  }, {
+    "id" : 87,
+    "searchId" : 29,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 40, 960610300 ]
+  }, {
+    "id" : 88,
+    "searchId" : 30,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 147527700 ]
+  }, {
+    "id" : 89,
+    "searchId" : 30,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 152570300 ]
+  }, {
+    "id" : 90,
+    "searchId" : 30,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 152570300 ]
+  }, {
+    "id" : 91,
+    "searchId" : 31,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 315487400 ]
+  }, {
+    "id" : 92,
+    "searchId" : 31,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 324081600 ]
+  }, {
+    "id" : 93,
+    "searchId" : 31,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 324081600 ]
+  }, {
+    "id" : 94,
+    "searchId" : 32,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 485929500 ]
+  }, {
+    "id" : 95,
+    "searchId" : 32,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 486868900 ]
+  }, {
+    "id" : 96,
+    "searchId" : 32,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 489398100 ]
+  }, {
+    "id" : 97,
+    "searchId" : 33,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 673413600 ]
+  }, {
+    "id" : 98,
+    "searchId" : 33,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 676388800 ]
+  }, {
+    "id" : 99,
+    "searchId" : 33,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 678230300 ]
+  }, {
+    "id" : 100,
+    "searchId" : 34,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 846418200 ]
+  }, {
+    "id" : 101,
+    "searchId" : 34,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 847949100 ]
+  }, {
+    "id" : 102,
+    "searchId" : 34,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 41, 847949100 ]
+  }, {
+    "id" : 103,
+    "searchId" : 35,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 13738800 ]
+  }, {
+    "id" : 104,
+    "searchId" : 35,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 13738800 ]
+  }, {
+    "id" : 105,
+    "searchId" : 35,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 23229100 ]
+  }, {
+    "id" : 106,
+    "searchId" : 36,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 205952300 ]
+  }, {
+    "id" : 107,
+    "searchId" : 36,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 205952300 ]
+  }, {
+    "id" : 108,
+    "searchId" : 36,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 213546800 ]
+  }, {
+    "id" : 109,
+    "searchId" : 37,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 432959000 ]
+  }, {
+    "id" : 110,
+    "searchId" : 37,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 437954400 ]
+  }, {
+    "id" : 111,
+    "searchId" : 37,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 24, 42, 440311100 ]
+  }, {
+    "id" : 112,
+    "searchId" : 38,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 26, 1, 54741800 ]
+  }, {
+    "id" : 113,
+    "searchId" : 38,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 26, 1, 57416100 ]
+  }, {
+    "id" : 114,
+    "searchId" : 38,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 26, 1, 57416100 ]
+  }, {
+    "id" : 115,
+    "searchId" : 39,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 26, 9, 512881400 ]
+  }, {
+    "id" : 116,
+    "searchId" : 39,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 26, 9, 513981600 ]
+  }, {
+    "id" : 117,
+    "searchId" : 39,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 26, 9, 513981600 ]
+  }, {
+    "id" : 118,
+    "searchId" : 40,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 27, 37, 272273400 ]
+  }, {
+    "id" : 119,
+    "searchId" : 40,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 27, 37, 273725600 ]
+  }, {
+    "id" : 120,
+    "searchId" : 40,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 27, 37, 274784400 ]
+  }, {
+    "id" : 121,
+    "searchId" : 41,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 22, 514751200 ]
+  }, {
+    "id" : 122,
+    "searchId" : 41,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 22, 517128900 ]
+  }, {
+    "id" : 123,
+    "searchId" : 41,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 22, 518223300 ]
+  }, {
+    "id" : 124,
+    "searchId" : 42,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 517350600 ]
+  }, {
+    "id" : 125,
+    "searchId" : 42,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 523946700 ]
+  }, {
+    "id" : 126,
+    "searchId" : 42,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 525755700 ]
+  }, {
+    "id" : 127,
+    "searchId" : 43,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 704740500 ]
+  }, {
+    "id" : 128,
+    "searchId" : 43,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 704740500 ]
+  }, {
+    "id" : 129,
+    "searchId" : 43,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 709350600 ]
+  }, {
+    "id" : 130,
+    "searchId" : 44,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 909289400 ]
+  }, {
+    "id" : 131,
+    "searchId" : 44,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 909289400 ]
+  }, {
+    "id" : 132,
+    "searchId" : 44,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 29, 909289400 ]
+  }, {
+    "id" : 133,
+    "searchId" : 45,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 133786200 ]
+  }, {
+    "id" : 134,
+    "searchId" : 45,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 133786200 ]
+  }, {
+    "id" : 135,
+    "searchId" : 45,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 139702900 ]
+  }, {
+    "id" : 136,
+    "searchId" : 46,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 593514500 ]
+  }, {
+    "id" : 137,
+    "searchId" : 46,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 593514500 ]
+  }, {
+    "id" : 138,
+    "searchId" : 46,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 598898400 ]
+  }, {
+    "id" : 139,
+    "searchId" : 47,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 784530600 ]
+  }, {
+    "id" : 140,
+    "searchId" : 47,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 787445100 ]
+  }, {
+    "id" : 141,
+    "searchId" : 47,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 787445100 ]
+  }, {
+    "id" : 142,
+    "searchId" : 48,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 955744400 ]
+  }, {
+    "id" : 143,
+    "searchId" : 48,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 957398100 ]
+  }, {
+    "id" : 144,
+    "searchId" : 48,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 30, 957398100 ]
+  }, {
+    "id" : 145,
+    "searchId" : 49,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 31, 147590800 ]
+  }, {
+    "id" : 146,
+    "searchId" : 49,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 31, 150068900 ]
+  }, {
+    "id" : 147,
+    "searchId" : 49,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 31, 152075700 ]
+  }, {
+    "id" : 148,
+    "searchId" : 50,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 31, 367475400 ]
+  }, {
+    "id" : 149,
+    "searchId" : 50,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 31, 369486500 ]
+  }, {
+    "id" : 150,
+    "searchId" : 50,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 31, 373731200 ]
+  }, {
+    "id" : 151,
+    "searchId" : 51,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 32, 833619200 ]
+  }, {
+    "id" : 152,
+    "searchId" : 51,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 32, 842239400 ]
+  }, {
+    "id" : 153,
+    "searchId" : 51,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 32, 843967200 ]
+  }, {
+    "id" : 154,
+    "searchId" : 52,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 13958400 ]
+  }, {
+    "id" : 155,
+    "searchId" : 52,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 19537900 ]
+  }, {
+    "id" : 156,
+    "searchId" : 52,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 20994800 ]
+  }, {
+    "id" : 157,
+    "searchId" : 53,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 195994700 ]
+  }, {
+    "id" : 158,
+    "searchId" : 53,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 197744900 ]
+  }, {
+    "id" : 159,
+    "searchId" : 53,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 197744900 ]
+  }, {
+    "id" : 160,
+    "searchId" : 54,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 369109800 ]
+  }, {
+    "id" : 161,
+    "searchId" : 54,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 369109800 ]
+  }, {
+    "id" : 162,
+    "searchId" : 54,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 375989700 ]
+  }, {
+    "id" : 163,
+    "searchId" : 55,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 594022700 ]
+  }, {
+    "id" : 164,
+    "searchId" : 55,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 594022700 ]
+  }, {
+    "id" : 165,
+    "searchId" : 55,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 28, 33, 594022700 ]
+  }, {
+    "id" : 166,
+    "searchId" : 56,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 17, 604899200 ]
+  }, {
+    "id" : 167,
+    "searchId" : 56,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 17, 604899200 ]
+  }, {
+    "id" : 168,
+    "searchId" : 56,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 17, 610377400 ]
+  }, {
+    "id" : 169,
+    "searchId" : 57,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 25, 544714900 ]
+  }, {
+    "id" : 170,
+    "searchId" : 57,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 25, 548448200 ]
+  }, {
+    "id" : 171,
+    "searchId" : 57,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 25, 549827600 ]
+  }, {
+    "id" : 172,
+    "searchId" : 58,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 25, 774648700 ]
+  }, {
+    "id" : 173,
+    "searchId" : 58,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 25, 774648700 ]
+  }, {
+    "id" : 174,
+    "searchId" : 58,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 25, 781335000 ]
+  }, {
+    "id" : 175,
+    "searchId" : 59,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 26, 80281100 ]
+  }, {
+    "id" : 176,
+    "searchId" : 59,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 26, 80281100 ]
+  }, {
+    "id" : 177,
+    "searchId" : 59,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 26, 84767100 ]
+  }, {
+    "id" : 178,
+    "searchId" : 60,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 26, 704836600 ]
+  }, {
+    "id" : 179,
+    "searchId" : 60,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 26, 708435800 ]
+  }, {
+    "id" : 180,
+    "searchId" : 60,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 26, 708435800 ]
+  }, {
+    "id" : 181,
+    "searchId" : 61,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 37, 714476600 ]
+  }, {
+    "id" : 182,
+    "searchId" : 61,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 37, 714476600 ]
+  }, {
+    "id" : 183,
+    "searchId" : 61,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 37, 722358300 ]
+  }, {
+    "id" : 184,
+    "searchId" : 62,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 37, 898634100 ]
+  }, {
+    "id" : 185,
+    "searchId" : 62,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 37, 901713500 ]
+  }, {
+    "id" : 186,
+    "searchId" : 62,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 31, 37, 903259200 ]
+  }, {
+    "id" : 187,
+    "searchId" : 63,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 314755300 ]
+  }, {
+    "id" : 188,
+    "searchId" : 63,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 314755300 ]
+  }, {
+    "id" : 189,
+    "searchId" : 63,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 320447300 ]
+  }, {
+    "id" : 190,
+    "searchId" : 64,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 495113300 ]
+  }, {
+    "id" : 191,
+    "searchId" : 64,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 496228800 ]
+  }, {
+    "id" : 192,
+    "searchId" : 64,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 498238600 ]
+  }, {
+    "id" : 193,
+    "searchId" : 65,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 702905700 ]
+  }, {
+    "id" : 194,
+    "searchId" : 65,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 706513500 ]
+  }, {
+    "id" : 195,
+    "searchId" : 65,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 32, 8, 709132700 ]
+  }, {
+    "id" : 196,
+    "searchId" : 66,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 31, 492228400 ]
+  }, {
+    "id" : 197,
+    "searchId" : 66,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 31, 495698700 ]
+  }, {
+    "id" : 198,
+    "searchId" : 66,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 31, 496495100 ]
+  }, {
+    "id" : 199,
+    "searchId" : 67,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 31, 711861100 ]
+  }, {
+    "id" : 200,
+    "searchId" : 67,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 31, 713955900 ]
+  }, {
+    "id" : 201,
+    "searchId" : 67,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 31, 715462200 ]
+  }, {
+    "id" : 202,
+    "searchId" : 68,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 284987100 ]
+  }, {
+    "id" : 203,
+    "searchId" : 68,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 287339000 ]
+  }, {
+    "id" : 204,
+    "searchId" : 68,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 291093100 ]
+  }, {
+    "id" : 205,
+    "searchId" : 69,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 427330100 ]
+  }, {
+    "id" : 206,
+    "searchId" : 69,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 432990300 ]
+  }, {
+    "id" : 207,
+    "searchId" : 69,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 435708600 ]
+  }, {
+    "id" : 208,
+    "searchId" : 70,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 645893900 ]
+  }, {
+    "id" : 209,
+    "searchId" : 70,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 650281800 ]
+  }, {
+    "id" : 210,
+    "searchId" : 70,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 34, 32, 652309400 ]
+  }, {
+    "id" : 211,
+    "searchId" : 71,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 35, 8, 285537000 ]
+  }, {
+    "id" : 212,
+    "searchId" : 71,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 35, 8, 295804200 ]
+  }, {
+    "id" : 213,
+    "searchId" : 71,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 35, 8, 300526700 ]
+  }, {
+    "id" : 214,
+    "searchId" : 72,
+    "carId" : 1,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 35, 15, 930688700 ]
+  }, {
+    "id" : 215,
+    "searchId" : 72,
+    "carId" : 3,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 35, 15, 931315300 ]
+  }, {
+    "id" : 216,
+    "searchId" : 72,
+    "carId" : 4,
+    "score" : 60,
+    "reason" : "Fits your budget perfectly. Matches your preferred fuel type.",
+    "createdAt" : [ 2026, 7, 2, 12, 35, 15, 935874200 ]
+  } ]
+}

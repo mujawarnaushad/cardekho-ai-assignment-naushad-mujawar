@@ -29,7 +29,6 @@ export class QuizComponent implements OnInit {
   constructor(private apiService: ApiService, private router: Router) {}
 
   ngOnInit() {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   nextStep() {

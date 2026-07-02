@@ -24,10 +24,10 @@
   </div>
 </div>
 
-<div *ngIf="showQuiz" id="quiz-section" class="slide-section" style="padding-top: 1rem; margin-bottom: 2rem;">
+<div *ngIf="showQuiz" id="quiz-section" class="slide-section animate-slide-up" style="padding-top: 1rem; margin-bottom: 2rem;">
   <app-quiz (quizCompleted)="onQuizCompleted()"></app-quiz>
 </div>
 
-<div *ngIf="showResult" id="result-section" class="slide-section" style="padding-top: 1rem;">
+<div *ngIf="showResult" id="result-section" class="slide-section animate-fade-in" style="padding-top: 1rem;">
   <app-result (restart)="onRestart()"></app-result>
 </div>

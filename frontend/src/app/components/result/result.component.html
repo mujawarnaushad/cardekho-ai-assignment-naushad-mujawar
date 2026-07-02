@@ -92,9 +92,8 @@
     </div>
   </div>
 
-  <div class="actions text-center animate-fade-in-delay">
-    <button class="btn-primary" (click)="compare()">Compare All</button>
-    <button (click)="onRestart()" class="btn-outline">Restart</button>
+  <div class="compare-section animate-fade-in-delay mt-5">
+    <app-compare (restart)="onRestart()"></app-compare>
   </div>
 </div>
 

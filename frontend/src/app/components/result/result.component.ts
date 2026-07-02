@@ -3,11 +3,12 @@ import { CommonModule } from '@angular/common';
 import { Router, RouterLink } from '@angular/router';
 import { ApiService } from '../../services/api.service';
 import { RecommendationResponse } from '../../models/car.model';
+import { CompareComponent } from '../compare/compare.component';
 
 @Component({
   selector: 'app-result',
   standalone: true,
-  imports: [CommonModule, RouterLink],
+  imports: [CommonModule, RouterLink, CompareComponent],
   templateUrl: './result.component.html',
   styleUrl: './result.component.css'
 })
@@ -39,8 +40,13 @@ export class ResultComponent implements OnInit {
       this.recommendations[0] = this.recommendations[index];
       this.recommendations[index] = temp;
       
-      // Scroll to top smoothly so the user sees the details
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      // Scroll to the header smoothly so the user sees the details without going to the very top
+      const header = document.querySelector('.header');
+      if (header) {
+        header.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
     }
   }
 

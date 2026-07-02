@@ -6,6 +6,8 @@ import { CompareComponent } from './components/compare/compare.component';
 
 export const routes: Routes = [
     { path: '', component: HomeComponent },
+    { path: 'quiz', component: QuizComponent },
+    { path: 'result', component: ResultComponent },
     { path: 'compare', component: CompareComponent },
     { path: '**', redirectTo: '' }
 ];
